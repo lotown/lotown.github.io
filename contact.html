@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Lotown LLC</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Lotown</a>
+  <button class="menu-button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="wood-windows.html">Wood Windows</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+<main class="page">
+<h1>Contact</h1>
+<p class="closing">Contact us! <a href="mailto:loretta@lotown.co">loretta@lotown.co</a></p>
+<form id="intake" action="https://formspree.io/f/xdezpbza" method="POST">
+<input type="hidden" name="_subject" value="New window project request">
+<input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="name">Name</label><input id="name" name="name" type="text" required autocomplete="name"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><label for="zipcode">Project zip code</label><input id="zipcode" name="zipcode" type="text" required inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title="5-digit zip code" autocomplete="postal-code"><label for="message">Message (optional)</label><textarea id="message" name="message" rows="5"></textarea>
+<fieldset><legend>Preferred contact method</legend>
+<label><input type="radio" name="contact_preference" value="Email" required> Email</label>
+<label><input type="radio" name="contact_preference" value="Phone"> Phone</label>
+<label><input type="radio" name="contact_preference" value="Both"> Both</label>
+</fieldset>
+<button class="button" type="submit">Send request</button>
+<p id="status" role="status"></p>
+</form>
+</main>
+<footer>Lotown LLC, Boise, Idaho. <a href="mailto:loretta@lotown.co">loretta@lotown.co</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
